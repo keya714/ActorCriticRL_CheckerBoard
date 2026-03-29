@@ -1,0 +1,248 @@
+========================================
+Evaluating trained agent...
+
+  0 1 2 3 4 5
+0 . o . o . o 
+1 o . o . o . 
+2 . . . . . . 
+3 . . . . . . 
+4 . x . x . x 
+5 x . x . x . 
+
+
+player_1 took action 303
+
+  0 1 2 3 4 5
+0 . o . o . o 
+1 o . . . o . 
+2 . . . o . . 
+3 . . . . . . 
+4 . x . x . x 
+5 x . x . x . 
+
+
+player_2 took action 1066
+
+  0 1 2 3 4 5
+0 . o . o . o 
+1 o . . . o . 
+2 . . . o . . 
+3 . . . . x . 
+4 . x . x . . 
+5 x . x . x . 
+
+
+player_1 took action 569
+
+  0 1 2 3 4 5
+0 . o . o . o 
+1 o . . . o . 
+2 . . . . . . 
+3 . . . . . . 
+4 . x . x . o 
+5 x . x . x . 
+
+
+player_2 took action 920
+
+  0 1 2 3 4 5
+0 . o . o . o 
+1 o . . . o . 
+2 . . . . . . 
+3 . . x . . . 
+4 . . . x . o 
+5 x . x . x . 
+
+
+player_1 took action 116
+
+  0 1 2 3 4 5
+0 . o . . . o 
+1 o . o . o . 
+2 . . . . . . 
+3 . . x . . . 
+4 . . . x . o 
+5 x . x . x . 
+
+
+player_2 took action 1177
+
+  0 1 2 3 4 5
+0 . o . . . o 
+1 o . o . o . 
+2 . . . . . . 
+3 . . x . . . 
+4 . x . x . o 
+5 x . . . x . 
+
+
+player_1 took action 303
+
+  0 1 2 3 4 5
+0 . o . . . o 
+1 o . . . o . 
+2 . . . o . . 
+3 . . x . . . 
+4 . x . x . o 
+5 x . . . x . 
+
+
+player_2 took action 994
+
+  0 1 2 3 4 5
+0 . o . . . o 
+1 o . . . o . 
+2 . . . o . . 
+3 . . x . x . 
+4 . x . . . o 
+5 x . . . x . 
+
+
+player_1 took action 377
+
+  0 1 2 3 4 5
+0 . o . . . o 
+1 o . . . . . 
+2 . . . o . o 
+3 . . x . x . 
+4 . x . . . o 
+5 x . . . x . 
+
+
+player_2 took action 800
+
+  0 1 2 3 4 5
+0 . o . . . o 
+1 o . x . . . 
+2 . . . . . o 
+3 . . x . . . 
+4 . x . . . o 
+5 x . . . x . 
+
+
+player_1 took action 51
+
+  0 1 2 3 4 5
+0 . . . . . o 
+1 o . . . . . 
+2 . . . o . o 
+3 . . x . . . 
+4 . x . . . o 
+5 x . . . x . 
+
+
+player_2 took action 730
+
+  0 1 2 3 4 5
+0 . . . . . o 
+1 o . . . x . 
+2 . . . . . o 
+3 . . . . . . 
+4 . x . . . o 
+5 x . . . x . 
+
+
+player_1 took action 195
+
+  0 1 2 3 4 5
+0 . . . . . . 
+1 o . . . . . 
+2 . . . o . o 
+3 . . . . . . 
+4 . x . . . o 
+5 x . . . x . 
+
+
+player_2 took action 920
+
+  0 1 2 3 4 5
+0 . . . . . . 
+1 o . . . . . 
+2 . . . o . o 
+3 . . x . . . 
+4 . . . . . o 
+5 x . . . x . 
+
+
+player_1 took action 565
+
+  0 1 2 3 4 5
+0 . . . . . . 
+1 o . . . . . 
+2 . . . . . o 
+3 . . . . . . 
+4 . o . . . o 
+5 x . . . x . 
+
+
+player_2 took action 1100
+
+  0 1 2 3 4 5
+0 . . . . . . 
+1 o . . . . . 
+2 . . . . . o 
+3 . . x . . . 
+4 . . . . . o 
+5 . . . . x . 
+
+
+player_1 took action 634
+
+  0 1 2 3 4 5
+0 . . . . . . 
+1 o . . . . . 
+2 . . . . . . 
+3 . . x . o . 
+4 . . . . . o 
+5 . . . . x . 
+
+
+player_2 took action 733
+
+  0 1 2 3 4 5
+0 . . . . . . 
+1 o . . . . . 
+2 . x . . . . 
+3 . . . . o . 
+4 . . . . . o 
+5 . . . . x . 
+
+
+player_1 took action 236
+
+  0 1 2 3 4 5
+0 . . . . . . 
+1 . . . . . . 
+2 . . . . . . 
+3 . . o . o . 
+4 . . . . . o 
+5 . . . . x . 
+
+
+player_2 took action 1251
+
+  0 1 2 3 4 5
+0 . . . . . . 
+1 . . . . . . 
+2 . . . . . . 
+3 . . o . o . 
+4 . . . x . o 
+5 . . . . . . 
+
+
+player_1 took action 824
+
+  0 1 2 3 4 5
+0 . . . . . . 
+1 . . . . . . 
+2 . . . . . . 
+3 . . o . . . 
+4 . . . . . o 
+5 . . O . . . 
+
+
+Final Cumulative Rewards:
+Player 1: 1.0
+Player 2: -1.0
+========================================
+
